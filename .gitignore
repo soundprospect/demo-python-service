@@ -3,6 +3,11 @@ __pycache__/
 *.py[codz]
 *$py.class
 
+# macOS system files
+.DS_Store
+**/.DS_Store
+**/._.DS_Store
+
 # C extensions
 *.so
 
